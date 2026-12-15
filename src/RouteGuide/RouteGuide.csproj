@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="$(RepoRoot)Plugin.props" />
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>RouteGuide</AssemblyName>
+    <RootNamespace>RouteGuide</RootNamespace>
+    <AssemblyTitle>Silksong Route Guide</AssemblyTitle>
+    <IsPlugin>true</IsPlugin>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <NoWarn>$(NoWarn);MSB3270;Harmony003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data/routes.json" />
+    <EmbeddedResource Include="Data/areas.json" />
+    <EmbeddedResource Include="Data/map_graph.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Art/compass_dial.png" />
+    <EmbeddedResource Include="Art/compass_needle.png" />
+    <EmbeddedResource Include="Art/banner.png" />
+  </ItemGroup>
+</Project>

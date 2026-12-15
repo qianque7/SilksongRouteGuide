@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+*.cache
+
+# IDE / user files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local SDK / tools
+.dotnet/
+.dotnet-tools/
+
+# Logs and scratch files
+*.log
+*.tmp
+*.bak

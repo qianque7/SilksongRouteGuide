@@ -1,0 +1,856 @@
+{
+  "version": 1,
+  "gameBuild": "1.1.33404",
+  "branches": [
+    "100percent",
+    "speedrun"
+  ],
+  "nodes": [
+    {
+      "id": "a1_moss_mother",
+      "name": "第一幕：击败苔藓之母",
+      "zone": "苔藓洞窟",
+      "scenes": [],
+      "requires": {
+        "all": [
+          "completedTutorial"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "defeatedMossMother"
+        ]
+      },
+      "order": 1,
+      "hint": "从苔藓洞窟开始，完成基础教学，击败苔藓之母，打开通往骨底镇的路。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "MossCave"
+    },
+    {
+      "id": "a1_bonebottom",
+      "name": "第一幕：抵达骨底镇",
+      "zone": "骨底镇",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "visitedBoneBottom"
+        ]
+      },
+      "order": 2,
+      "hint": "离开苔藓洞窟，到达骨底镇休整、补给并购买地图。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Bonetown"
+    },
+    {
+      "id": "a1_bell_beast",
+      "name": "第一幕：骨森林与贝尔兽",
+      "zone": "骨髓洞窟",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "defeatedBellBeast"
+        ]
+      },
+      "order": 3,
+      "hint": "穿过骨髓洞窟（骨森林），击败贝尔兽，开启钟道交通。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Bone"
+    },
+    {
+      "id": "a1_deep_docks",
+      "name": "第一幕：探索深水码头",
+      "zone": "深水码头",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "visitedDeepDocks"
+        ]
+      },
+      "order": 4,
+      "hint": "进入深水码头并完成该区域主线探索，途中会第一次遭遇蕾丝。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Dock"
+    },
+    {
+      "id": "a1_wilds",
+      "name": "第一幕：远野",
+      "zone": "远野",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "visitedWilds"
+        ]
+      },
+      "order": 5,
+      "hint": "前往远野，继续向灰沼与钟心镇方向推进。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Wilds"
+    },
+    {
+      "id": "a1_greymoor",
+      "name": "第一幕：灰沼",
+      "zone": "灰沼",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "visitedGreymoor"
+        ]
+      },
+      "order": 6,
+      "hint": "穿过灰沼，处理沿途的 Boss 与主线遭遇，前往壳木林/钟心镇。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Greymoor"
+    },
+    {
+      "id": "a1_splinter_queen",
+      "name": "第一幕：壳木林与尖刺女王",
+      "zone": "壳木林",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "defeatedSplinterQueen"
+        ]
+      },
+      "order": 7,
+      "hint": "探索壳木林并击败尖刺女王（Sister Splinter），获得后续路线所需的关键能力。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Shellwood"
+    },
+    {
+      "id": "a1_bellhart",
+      "name": "第一幕：钟心镇",
+      "zone": "钟心镇",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "visitedBellhart"
+        ]
+      },
+      "order": 8,
+      "hint": "抵达钟心镇（Bellhart），接取并推进主线/愿望任务。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Belltown"
+    },
+    {
+      "id": "a1_last_judge",
+      "name": "第一幕：击败最后审判者",
+      "zone": "审判者之路",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "defeatedLastJudge"
+        ]
+      },
+      "order": 9,
+      "hint": "前往审判者之路/宏伟城门，击败最后审判者（Last Judge）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "JudgeSteps"
+    },
+    {
+      "id": "clawline",
+      "name": "飞针冲刺 Clawline",
+      "zone": "圣堡工厂/大熔釜",
+      "scenes": [
+        "Room_Underworks",
+        "Room_Cauldron"
+      ],
+      "requires": {
+        "all": [
+          "hasWalljump",
+          "hasNeedolin"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "hasHarpoonDash"
+        ]
+      },
+      "order": 10,
+      "hint": "前往圣堡下层工厂，穿过熔岩后到达祭坛取得飞针冲刺。这是二段跳的前置。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Cog"
+    },
+    {
+      "id": "a2_start",
+      "name": "第一幕结束：进入合唱厅",
+      "zone": "圣堡·合唱厅",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "act2Started"
+        ]
+      },
+      "order": 11,
+      "hint": "击败最后审判者后打开圣堡大门，进入合唱厅，第二幕开始。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Song"
+    },
+    {
+      "id": "faydown",
+      "name": "雪灵斗篷 二段跳",
+      "zone": "雪灵山",
+      "scenes": [
+        "Room_MountFay"
+      ],
+      "requires": {
+        "all": [
+          "hasHarpoonDash"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "hasDoubleJump"
+        ]
+      },
+      "order": 20,
+      "hint": "用飞针冲刺攀登雪灵山顶，在机械装置前弹奏织忆弦针获得二段跳。Act3 前置。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Peak"
+    },
+    {
+      "id": "melody_architect",
+      "name": "建筑师旋律 Architect's Melody",
+      "zone": "圣堡·发条核心",
+      "scenes": [
+        "Cog_09"
+      ],
+      "requires": {
+        "all": [
+          "defeatedCogworkDancers",
+          "hasHarpoonDash"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "HasMelodyArchitect"
+        ]
+      },
+      "order": 21,
+      "hint": "从发条核心长椅走右侧平台向上，拉杠杆打开上层捷径，用飞针冲刺通过平台迷宫，解开顶层圆柱谜题，在 Cog_09 音乐室取得建筑师旋律。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Cog"
+    },
+    {
+      "id": "trobbio",
+      "name": "舞台 Boss：特罗比奥 Trobbio",
+      "zone": "低语书库·舞台",
+      "scenes": [
+        "Library_13"
+      ],
+      "requires": {
+        "all": [
+          "defeatedCogworkDancers",
+          "hasHarpoonDash",
+          "hasDoubleJump"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "defeatedTrobbio"
+        ]
+      },
+      "order": 22,
+      "hint": "前往低语书库（Whispering Vaults / Library）的舞台（Library_13），击败特罗比奥。这是取得守库人旋律的必经 Boss。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Library"
+    },
+    {
+      "id": "melody_librarian",
+      "name": "守库人旋律 Vaultkeeper's Melody",
+      "zone": "低语书库",
+      "scenes": [
+        "Library_08"
+      ],
+      "requires": {
+        "all": [
+          "defeatedTrobbio",
+          "hasHarpoonDash"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "HasMelodyLibrarian"
+        ]
+      },
+      "order": 23,
+      "hint": "在低语书库最深处找到圣圆柱（Sacred Cylinder），回到 Library_08 交给守库人卡迪尼乌斯，再用织忆弦针演奏学得守库人旋律。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Library"
+    },
+    {
+      "id": "melody_conductor",
+      "name": "指挥家旋律 Conductor's Melody",
+      "zone": "高庭",
+      "scenes": [
+        "Hang_12"
+      ],
+      "requires": {
+        "all": [
+          "defeatedCogworkDancers",
+          "hasHarpoonDash",
+          "hasDoubleJump"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "HasMelodyConductor"
+        ]
+      },
+      "order": 24,
+      "hint": "从合唱厅左上角用飞针冲刺上高庭（High Halls）。若没买高庭地图，先在高庭的制图师处买地图；一路向上清完竞技场，到 Hang_12 与指挥家巴拉多尔对话学得旋律。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Hang"
+    },
+    {
+      "id": "melody_lift",
+      "name": "三重旋律演奏：打开摇篮升降机",
+      "zone": "发条舞者房",
+      "scenes": [
+        "Cog_Dancers"
+      ],
+      "requires": {
+        "all": [
+          "HasMelodyArchitect",
+          "HasMelodyConductor",
+          "HasMelodyLibrarian"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "UnlockedMelodyLift"
+        ]
+      },
+      "order": 25,
+      "hint": "集齐三段旋律后回到发条舞者 Boss 房（Cog_Dancers）的三座古像/升降机前，演奏三重旋律，打开通往摇篮的升降机。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Cog"
+    },
+    {
+      "id": "superjump",
+      "name": "灵丝升腾 超级跳",
+      "zone": "深渊",
+      "scenes": [
+        "Room_Abyss"
+      ],
+      "requires": {
+        "all": [
+          "act3_wokeUp"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "hasSuperJump"
+        ]
+      },
+      "order": 30,
+      "hint": "进入第三幕后前往深渊最右侧的大坑，跳下取得灵丝升腾。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Abyss"
+    },
+    {
+      "id": "lace_cradle",
+      "name": "摇篮蕾丝 Lace",
+      "zone": "摇篮",
+      "scenes": [
+        "Song_Tower_01",
+        "Cradle_01"
+      ],
+      "requires": {
+        "all": [
+          "UnlockedMelodyLift"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "defeatedLaceTower"
+        ]
+      },
+      "order": 35,
+      "hint": "乘升降机进入摇篮，击败蕾丝，取得第三个丝之心，完成第二幕主线。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Cradle"
+    },
+    {
+      "id": "act3_prep",
+      "name": "第三幕：丝与魂准备",
+      "zone": "钟心镇/圣堡",
+      "scenes": [
+        "Room_Bellhart",
+        "Room_Songclave"
+      ],
+      "requires": {
+        "all": [
+          "hasDoubleJump",
+          "defeatedLaceTower"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "act3_wokeUp"
+        ]
+      },
+      "order": 40,
+      "hint": "完成丝与魂愿望链：6个前置愿望、4个魂缚部件、17任务点，击败摇篮蕾丝后选择织忆弦针结局进入第三幕。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Bellshrine"
+    },
+    {
+      "id": "a3_final",
+      "name": "第三幕：古之心与最终结局",
+      "zone": "第三幕",
+      "scenes": [
+        "Cradle_03"
+      ],
+      "requires": {
+        "all": [
+          "act3_wokeUp",
+          "hasSuperJump"
+        ]
+      },
+      "completeWhen": {
+        "all": [
+          "CompletedEndings>=1"
+        ]
+      },
+      "order": 50,
+      "hint": "完成丝与魂愿望链进入第三幕后：先去深渊取得灵丝升腾，再收集古之心并推进第三幕主线，最终通关。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Cradle"
+    },
+    {
+      "id": "spool_belltown",
+      "name": "钟心镇灵丝轴购买",
+      "zone": "钟心镇",
+      "scenes": [
+        "Room_Belltown"
+      ],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "PurchasedBelltownSpoolSegment"
+        ]
+      },
+      "order": 60,
+      "hint": "钟心镇芙蕾商店购买灵丝轴碎片（270念珠，需先完成失踪送货员愿望）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Belltown"
+    },
+    {
+      "id": "locket_belltown",
+      "name": "钟心镇忆境纪念盒",
+      "zone": "钟心镇",
+      "scenes": [
+        "Room_Belltown"
+      ],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "PurchasedBelltownMemoryLocket"
+        ]
+      },
+      "order": 61,
+      "hint": "钟心镇芙蕾商店购买忆境纪念盒（330念珠）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Belltown"
+    },
+    {
+      "id": "toolkit_forge",
+      "name": "锻造之女工具包",
+      "zone": "圣堡",
+      "scenes": [
+        "Room_Forge"
+      ],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "PurchasedForgeToolKit"
+        ]
+      },
+      "order": 62,
+      "hint": "锻造之女商店购买工具包升级。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Cog"
+    },
+    {
+      "id": "SavedFlea_Dock_16",
+      "name": "迷途跳蚤 Dock",
+      "zone": "Dock",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Dock_16"
+        ]
+      },
+      "order": 100,
+      "hint": "解救跳蚤 SavedFlea_Dock_16（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Dock"
+    },
+    {
+      "id": "SavedFlea_Greymoor_15b",
+      "name": "迷途跳蚤 Greymoor",
+      "zone": "Greymoor",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Greymoor_15b"
+        ]
+      },
+      "order": 101,
+      "hint": "解救跳蚤 SavedFlea_Greymoor_15b（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Greymoor"
+    },
+    {
+      "id": "SavedFlea_Greymoor_06",
+      "name": "迷途跳蚤 Greymoor",
+      "zone": "Greymoor",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Greymoor_06"
+        ]
+      },
+      "order": 102,
+      "hint": "解救跳蚤 SavedFlea_Greymoor_06（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Greymoor"
+    },
+    {
+      "id": "SavedFlea_Bone_East_10_Church",
+      "name": "迷途跳蚤 Bone",
+      "zone": "Bone",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Bone_East_10_Church"
+        ]
+      },
+      "order": 103,
+      "hint": "解救跳蚤 SavedFlea_Bone_East_10_Church（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Bone"
+    },
+    {
+      "id": "SavedFlea_Coral_35",
+      "name": "迷途跳蚤 Coral",
+      "zone": "Coral",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Coral_35"
+        ]
+      },
+      "order": 104,
+      "hint": "解救跳蚤 SavedFlea_Coral_35（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Coral"
+    },
+    {
+      "id": "SavedFlea_Dust_12",
+      "name": "迷途跳蚤 Dust",
+      "zone": "Dust",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Dust_12"
+        ]
+      },
+      "order": 105,
+      "hint": "解救跳蚤 SavedFlea_Dust_12（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Dust"
+    },
+    {
+      "id": "SavedFlea_Dust_09",
+      "name": "迷途跳蚤 Dust",
+      "zone": "Dust",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Dust_09"
+        ]
+      },
+      "order": 106,
+      "hint": "解救跳蚤 SavedFlea_Dust_09（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Dust"
+    },
+    {
+      "id": "SavedFlea_Slab_Cell",
+      "name": "迷途跳蚤 Slab",
+      "zone": "Slab",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Slab_Cell"
+        ]
+      },
+      "order": 107,
+      "hint": "解救跳蚤 SavedFlea_Slab_Cell（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Slab"
+    },
+    {
+      "id": "SavedFlea_Shadow_28",
+      "name": "迷途跳蚤 Shadow",
+      "zone": "Shadow",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Shadow_28"
+        ]
+      },
+      "order": 108,
+      "hint": "解救跳蚤 SavedFlea_Shadow_28（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Shadow"
+    },
+    {
+      "id": "SavedFlea_Dock_03d",
+      "name": "迷途跳蚤 Dock",
+      "zone": "Dock",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Dock_03d"
+        ]
+      },
+      "order": 109,
+      "hint": "解救跳蚤 SavedFlea_Dock_03d（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Dock"
+    },
+    {
+      "id": "SavedFlea_Under_23",
+      "name": "迷途跳蚤 Under",
+      "zone": "Under",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Under_23"
+        ]
+      },
+      "order": 110,
+      "hint": "解救跳蚤 SavedFlea_Under_23（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Under"
+    },
+    {
+      "id": "SavedFlea_Shadow_10",
+      "name": "迷途跳蚤 Shadow",
+      "zone": "Shadow",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Shadow_10"
+        ]
+      },
+      "order": 111,
+      "hint": "解救跳蚤 SavedFlea_Shadow_10（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Shadow"
+    },
+    {
+      "id": "SavedFlea_Coral_24",
+      "name": "迷途跳蚤 Coral",
+      "zone": "Coral",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Coral_24"
+        ]
+      },
+      "order": 112,
+      "hint": "解救跳蚤 SavedFlea_Coral_24（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Coral"
+    },
+    {
+      "id": "SavedFlea_Library_09",
+      "name": "迷途跳蚤 Library",
+      "zone": "Library",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Library_09"
+        ]
+      },
+      "order": 113,
+      "hint": "解救跳蚤 SavedFlea_Library_09（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Library"
+    },
+    {
+      "id": "SavedFlea_Song_11",
+      "name": "迷途跳蚤 Song",
+      "zone": "Song",
+      "scenes": [],
+      "requires": {
+        "all": []
+      },
+      "completeWhen": {
+        "all": [
+          "SavedFlea_Song_11"
+        ]
+      },
+      "order": 114,
+      "hint": "解救跳蚤 SavedFlea_Song_11（存档字段已确认存在）。",
+      "branches": [
+        "100percent"
+      ],
+      "mapArea": "Song"
+    }
+  ]
+}
