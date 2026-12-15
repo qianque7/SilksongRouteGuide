@@ -1,5 +1,7 @@
 # Silksong Route Guide 安装说明
 
+> 面向自动化 agent 的安装流程见 [AGENT_INSTALL.md](AGENT_INSTALL.md)。
+
 ## 功能概述
 
 插件读取当前存档，自动找出主线下一步目标，并在游戏地图上给出指引：

@@ -28,6 +28,8 @@
 
 详细步骤见 [INSTALL.md](INSTALL.md)。
 
+自动化 agent 请使用 [AGENT_INSTALL.md](AGENT_INSTALL.md) 中的确定性流程。
+
 快速安装：
 
 1. 确保游戏已安装 BepInEx 5，游戏根目录存在 `winhttp.dll`、`doorstop_config.ini` 和 `BepInEx\`；
